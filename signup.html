@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Sign Up | Sri NV Realestate & Advisory</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#004ac6",
+                        "on-primary": "#ffffff",
+                        "background": "#f8f9ff",
+                        "on-background": "#0b1c30",
+                    },
+                    fontFamily: {
+                        "h1": ["Manrope"],
+                        "body": ["Inter"],
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background font-body text-on-background selection:bg-primary/20">
+    <div class="min-h-screen flex">
+        <!-- Left Side: Form -->
+        <div class="flex-1 flex flex-col justify-center py-12 px-6 sm:px-12 lg:flex-none lg:w-[500px] xl:w-[600px] bg-white dark:bg-slate-950 transition-colors duration-300">
+            <div class="mx-auto w-full max-w-sm lg:w-96">
+                <div class="mb-10">
+                    <a href="code.html" class="flex items-center gap-3 text-xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-8">
+                        <img src="logo.png" alt="Sri NV Logo" class="h-10 w-10 object-contain">
+                        Sri NV Realestate & Advisory
+                    </a>
+                    <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Create an account</h2>
+                    <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">
+                        Join our community of home seekers and investors.
+                    </p>
+                </div>
+
+                <div class="mt-8">
+                    <div class="space-y-6">
+                        <!-- Social Logins -->
+                        <div class="grid grid-cols-2 gap-3">
+                            <button class="flex w-full items-center justify-center gap-3 rounded-lg bg-white dark:bg-slate-900 px-3 py-2 text-sm font-semibold text-slate-900 dark:text-white shadow-sm ring-1 ring-inset ring-slate-300 dark:ring-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+                                <img class="h-5 w-5" src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google">
+                                <span class="text-sm">Google</span>
+                            </button>
+                            <button class="flex w-full items-center justify-center gap-3 rounded-lg bg-white dark:bg-slate-900 px-3 py-2 text-sm font-semibold text-slate-900 dark:text-white shadow-sm ring-1 ring-inset ring-slate-300 dark:ring-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+                                <img class="h-5 w-5" src="https://www.svgrepo.com/show/448239/microsoft.svg" alt="Microsoft">
+                                <span class="text-sm">Microsoft</span>
+                            </button>
+                        </div>
+
+                        <div class="relative">
+                            <div class="absolute inset-0 flex items-center" aria-hidden="true">
+                                <div class="w-full border-t border-slate-200 dark:border-slate-800"></div>
+                            </div>
+                            <div class="relative flex justify-center text-sm font-medium leading-6">
+                                <span class="bg-white dark:bg-slate-950 px-6 text-slate-400">Or continue with</span>
+                            </div>
+                        </div>
+
+                        <form id="signupForm" onsubmit="handleSignup(event)" class="space-y-5">
+                            <div>
+                                <label for="email" class="block text-sm font-medium leading-6 text-slate-900 dark:text-white">Email address</label>
+                                <div class="mt-2">
+                                    <input id="email" name="email" type="email" autocomplete="email" required class="block w-full rounded-lg border-0 py-2.5 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-primary dark:bg-slate-900 dark:text-white dark:ring-slate-800 sm:text-sm sm:leading-6 transition-all">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="password" class="block text-sm font-medium leading-6 text-slate-900 dark:text-white">Password</label>
+                                <div class="mt-2">
+                                    <input id="password" name="password" type="password" autocomplete="new-password" required class="block w-full rounded-lg border-0 py-2.5 text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 placeholder:text-slate-400 focus:ring-2 focus:ring-inset focus:ring-primary dark:bg-slate-900 dark:text-white dark:ring-slate-800 sm:text-sm sm:leading-6 transition-all">
+                                </div>
+                            </div>
+
+                            <div class="flex items-center">
+                                <input id="terms" name="terms" type="checkbox" required class="h-4 w-4 rounded border-slate-300 text-primary focus:ring-primary dark:bg-slate-900 dark:border-slate-800">
+                                <label for="terms" class="ml-3 block text-sm leading-6 text-slate-600 dark:text-slate-400">
+                                    I agree to the <a href="#" class="font-semibold text-primary hover:text-primary/80">Terms</a> and <a href="#" class="font-semibold text-primary hover:text-primary/80">Privacy Policy</a>
+                                </label>
+                            </div>
+
+                            <div>
+                                <button type="submit" class="flex w-full justify-center rounded-lg bg-primary px-3 py-3 text-sm font-semibold leading-6 text-white shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-all active:scale-[0.98]">
+                                    Create Account
+                                </button>
+                            </div>
+                        </form>
+                        <script>
+                            function handleSignup(e) {
+                                e.preventDefault();
+                                const email = document.getElementById('email').value;
+                                const password = document.getElementById('password').value;
+                                const terms = document.getElementById('terms').checked;
+                                if (email && password && terms) {
+                                    sessionStorage.setItem('userEmail', email);
+                                    window.location.href = 'dashboard.html';
+                                }
+                            }
+                        </script>
+
+                        <p class="mt-10 text-center text-sm text-slate-500">
+                            Already have an account?
+                            <a href="login.html" class="font-semibold leading-6 text-primary hover:text-primary/80">Log in</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side: Background Image Carousel -->
+        <div class="hidden lg:block relative flex-1 overflow-hidden">
+            <div id="carousel" class="absolute top-0 left-0 h-full flex transition-transform duration-1000 ease-in-out" style="width: 300%;">
+                <!-- Slide 1: Aerial land plots view -->
+                <div class="w-1/3 h-full relative">
+                    <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1920&q=85&auto=format&fit=crop" alt="Aerial view of premium land plots">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/70 via-slate-900/20 to-transparent"></div>
+                    <div class="absolute bottom-16 left-10 right-10 text-white">
+                        <span class="inline-block px-3 py-1 bg-green-500/80 backdrop-blur-md text-xs font-bold rounded-full uppercase tracking-widest mb-3">Available Now</span>
+                        <h3 class="text-2xl font-bold mb-1">Premium Land Parcels</h3>
+                        <p class="text-white/70 text-sm">RERA approved plots ready for development in prime locations.</p>
+                    </div>
+                </div>
+                <!-- Slide 2: Green countryside land -->
+                <div class="w-1/3 h-full relative">
+                    <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1920&q=85&auto=format&fit=crop" alt="Green countryside land investment">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/70 via-slate-900/20 to-transparent"></div>
+                    <div class="absolute bottom-16 left-10 right-10 text-white">
+                        <span class="inline-block px-3 py-1 bg-emerald-500/80 backdrop-blur-md text-xs font-bold rounded-full uppercase tracking-widest mb-3">High Returns</span>
+                        <h3 class="text-2xl font-bold mb-1">High-Value Land Investment</h3>
+                        <p class="text-white/70 text-sm">Invest in rapidly growing residential corridors across Tamil Nadu.</p>
+                    </div>
+                </div>
+                <!-- Slide 3: Sunset over farm land -->
+                <div class="w-1/3 h-full relative">
+                    <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1920&q=85&auto=format&fit=crop" alt="Scenic land site at sunset">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/70 via-slate-900/20 to-transparent"></div>
+                    <div class="absolute bottom-16 left-10 right-10 text-white">
+                        <span class="inline-block px-3 py-1 bg-blue-500/80 backdrop-blur-md text-xs font-bold rounded-full uppercase tracking-widest mb-3">Clear Titles</span>
+                        <h3 class="text-2xl font-bold mb-1">Transparent Dealings</h3>
+                        <p class="text-white/70 text-sm">All plots with verified ownership and clear documentation.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute bottom-8 left-0 right-0 flex justify-center">
+                <div class="flex gap-2">
+                    <div class="h-1 w-8 bg-white rounded-full opacity-100 transition-all duration-300 indicator"></div>
+                    <div class="h-1 w-8 bg-white rounded-full opacity-30 transition-all duration-300 indicator"></div>
+                    <div class="h-1 w-8 bg-white rounded-full opacity-30 transition-all duration-300 indicator"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
